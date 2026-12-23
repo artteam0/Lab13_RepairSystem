@@ -271,6 +271,9 @@
 			<Document>ЗаявкаНаРемонт</Document>
 			<InformationRegister>СтатусыЗаявок</InformationRegister>
 			<InformationRegister>ВремяВыполненияЗаявок</InformationRegister>
+			<Report>ЗагруженностьРемонтнойСлужбы</Report>
+			<Report>РейтингНеисправностей</Report>
+			<Subsystem>Ремонт</Subsystem>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
