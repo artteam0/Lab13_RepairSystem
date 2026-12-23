@@ -269,6 +269,8 @@
 			<Catalog>Сотрудники</Catalog>
 			<Enum>СтатусыРемонта</Enum>
 			<Document>ЗаявкаНаРемонт</Document>
+			<InformationRegister>СтатусыЗаявок</InformationRegister>
+			<InformationRegister>ВремяВыполненияЗаявок</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
