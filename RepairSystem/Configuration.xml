@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0</Version>
+			<Version>1.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -264,6 +264,9 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Report>ЗагруженностьРемонтнойСлужбы</Report>
+			<Report>РейтингНеисправностей</Report>
+			<Subsystem>Ремонт</Subsystem>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
