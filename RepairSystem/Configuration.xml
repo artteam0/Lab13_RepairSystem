@@ -267,6 +267,8 @@
 			<Catalog>Оборудование</Catalog>
 			<Catalog>ВидыНеисправностей</Catalog>
 			<Catalog>Сотрудники</Catalog>
+			<Enum>СтатусыРемонта</Enum>
+			<Document>ЗаявкаНаРемонт</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
